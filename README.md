@@ -22,6 +22,12 @@ none of those choices walks you into a wall.
 
 ## Try it
 
+[Download the offline game](https://github.com/AthenaTheOwl/starforge-choicescript-demo/raw/refs/heads/main/docs/starforge-act-1.zip). Extract the ZIP and open **Play Starforge.html**. Choose **Begin Act 1** and press **Next**. **Show Stats** displays the five starting attributes and your scene count. Keep the tab open as you read. Refreshing this edition starts the route over.
+
+To rebuild the reader archive from the checked-in game, run `python tools/package_reader.py` with Node installed.
+
+## Verify the route
+
 One command. It runs the release gate — a public-scope check, a path-and-dead-letter audit,
 then ChoiceScript's own quicktest and randomtest against the vendored engine:
 
@@ -133,4 +139,4 @@ their own repos.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+The repository includes a [project MIT license](LICENSE). The bundled ChoiceScript interpreter carries its own [ChoiceScript License v1.0](tools/vendor/choicescript/LICENSE.txt). The four OpenDyslexic fonts carry Abbie Gonzalez’s copyright notice and the [SIL Open Font License 1.1](web/OpenDyslexic-LICENSE.txt). The downloadable reader includes all three notices.
