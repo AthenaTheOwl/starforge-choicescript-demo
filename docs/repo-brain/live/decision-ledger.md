@@ -1,13 +1,13 @@
 # Decision Ledger
 
-## D-001 - Keep ChoiceScript Separate
+## D-001: Keep ChoiceScript Separate
 
 Decision: ChoiceScript is its own repo rather than a mode inside Twine.
 
 Reason: ChoiceScript proves a different engine claim: visible stats, automated
 branch testing, and a CYOA-style flow.
 
-## D-002 - Vendor Engine Snapshot
+## D-002: Vendor Engine Snapshot
 
 Decision: The ChoiceScript engine/test harness is vendored under
 `tools/vendor/choicescript`.
@@ -15,7 +15,7 @@ Decision: The ChoiceScript engine/test harness is vendored under
 Reason: The engine is plain JavaScript and quicktest/randomtest are the native
 verification tools.
 
-## D-003 - Mirror Source Into Harness
+## D-003: Mirror Source Into Harness
 
 Decision: The release gate copies `web/mygame` into a temporary vendored test
 game before running quicktest/randomtest.

@@ -1,4 +1,4 @@
-# Verification scope — October 18, 2026
+# Verification scope: October 18, 2026
 
 `python tools/check_release.py` passed public-scope validation, the route
 audit, ChoiceScript quicktest and randomtest. The audit counted 143 choices,
