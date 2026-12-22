@@ -10,8 +10,8 @@ writes on yet.
 [Starforge Canticles](https://www.royalroad.com/fiction/149065/starforge-canticles)
 is a serialized speculative-fiction novel by Cessnya Lin. This repo takes the full
 released Act 1 route and turns it into a playable ChoiceScript game: every main
-chapter, the optional lettered scenes hanging off them, and five declared stats —
-resolve, empathy, tech, lattice, crew_trust, all starting at a neutral 50 — plus a
+chapter, the optional lettered scenes hanging off them, and five declared stats:
+resolve, empathy, tech, lattice, crew_trust, all starting at a neutral 50, plus a
 counter for scenes seen. The stats show on the stats screen, but no choice reads or
 changes them yet; the scene counter is the only number that moves.
 
@@ -28,7 +28,7 @@ To rebuild the reader archive from the checked-in game, run `python tools/packag
 
 ## Verify the route
 
-One command. It runs the release gate — a public-scope check, a path-and-dead-letter audit,
+One command. It runs the release gate: a public-scope check, a path-and-dead-letter audit,
 then ChoiceScript's own quicktest and randomtest against the vendored engine:
 
 ```powershell
@@ -83,7 +83,7 @@ regenerate from `../starforge-narrative-tools/prose/act1` before validation.
 
 ## Live demo
 
-The `web/` directory is a self-contained static ChoiceScript build — the vendored
+The `web/` directory is a self-contained static ChoiceScript build: the vendored
 runtime plus the generated Act 1 game. No build step, no server-side code, so it
 deploys to Vercel as a static site.
 
@@ -115,19 +115,19 @@ Open `http://localhost:8001/mygame/index.html`.
 Same Act 1, four playable shapes. This repo is the stat-sheet one; the rest of the
 Starforge cluster does it differently:
 
-- [starforge-narrative-tools](https://github.com/AthenaTheOwl/starforge-narrative-tools) — the public Act 1 corpus plus the conversion and validation tooling everything else feeds from.
-- [starforge-twine-demo](https://github.com/AthenaTheOwl/starforge-twine-demo) — the full Act 1 route as a single-HTML Twine/SugarCube build.
-- [starforge-renpy-demo](https://github.com/AthenaTheOwl/starforge-renpy-demo) — the Act 1 Ren'Py visual-novel copy.
-- [starforge-rpg-prototype](https://github.com/AthenaTheOwl/starforge-rpg-prototype) — the Act 1 Godot RPG prototype copy.
+- [starforge-narrative-tools](https://github.com/AthenaTheOwl/starforge-narrative-tools): the public Act 1 corpus plus the conversion and validation tooling everything else feeds from.
+- [starforge-twine-demo](https://github.com/AthenaTheOwl/starforge-twine-demo): the full Act 1 route as a single-HTML Twine/SugarCube build.
+- [starforge-renpy-demo](https://github.com/AthenaTheOwl/starforge-renpy-demo): the Act 1 Ren'Py visual-novel copy.
+- [starforge-rpg-prototype](https://github.com/AthenaTheOwl/starforge-rpg-prototype): the Act 1 Godot RPG prototype copy.
 
 ## Layout
 
 What's in the repo, and what's deliberately kept out:
 
-- `web/mygame/` — the playable ChoiceScript source (67 scenes plus stats screen).
-- `tools/generate_full_act1.py` — the source-to-scene generator.
-- `tools/vendor/choicescript/` — the engine and test-harness snapshot.
-- `tools/check_release.py` — the deterministic gate; `tools/playtest_audit.py` the path audit.
+- `web/mygame/`: the playable ChoiceScript source (67 scenes plus stats screen).
+- `tools/generate_full_act1.py`: the source-to-scene generator.
+- `tools/vendor/choicescript/`: the engine and test-harness snapshot.
+- `tools/check_release.py`: the deterministic gate; `tools/playtest_audit.py` the path audit.
 - repo-brain and spec docs under `docs/`.
 
 Left out on purpose: unreleased later-act prose and spec content, runtime logs and
